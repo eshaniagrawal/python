@@ -1,0 +1,49 @@
+import random
+import time
+
+nums = [1,2,3,4,5,6]
+
+winners = random.sample(nums, 3)
+
+print("Lucky Draw Starting...\n")
+
+for n in winners:
+    time.sleep(2)   # waits 2 seconds
+    print("Winner:", n)
+
+
+import random
+nums = list(range(1, 7))   # numbers from 1 to 6
+random.shuffle(nums)
+count = 0
+
+for num in nums:
+
+    input("Press Enter for next winner: ")
+    print("Winner:", num)
+    count += 1
+    if count == 3:
+        print("3 winners declared. Program stopped.")
+        break
+
+
+import random
+nums = list(range(1, 7))   # numbers from 1 to 6
+random.shuffle(nums)
+count = 0
+for num in nums:
+
+    input("Press Enter for next winner: ")
+
+    print("Winner:", num)
+    count += 1
+
+    if count == 3:
+
+        print("3 winners declared. Program stopped.")
+
+        break
+
+
+
+
